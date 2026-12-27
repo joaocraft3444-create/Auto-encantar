@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-encantar",
+  "version": "1.0.0",
+  "name": "Auto Encantar",
+  "description": "Encanta uma espada, limpa no rebolo e repete ate acabar o XP.",
+  "environment": "client",
+  "entrypoints": { "meteor": ["br.autoencantar.AutoEncantarAddon"] },
+  "depends": { "java": ">=25", "minecraft": "~26.3", "meteor-client": "*" }
+}
